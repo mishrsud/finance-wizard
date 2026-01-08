@@ -220,26 +220,30 @@ interface ComparisonResults {
 ## 7. Implementation Phases
 
 ### Phase 1: Core Calculator (Week 1)
-- Set up project structure with React + TypeScript
-- Implement loan calculation algorithms
-- Create input form with validation
-- Calculate and display basic payment amount
-- Unit tests for calculation functions
+1. Set up project structure with React using vite + TypeScript
+2. Implement loan calculation algorithms
+3. Create input form with validation
+4. Calculate and display basic payment amount
+5. Unit tests using vite for calculation functions
 
 ### Phase 2: Amortization Schedule (Week 2)
-- Generate complete payment schedule
-- Build schedule table component with pagination
-- Implement date calculations for each payment
-- Add balloon payment handling
-- Handle edge cases (early payoff, final payment adjustment)
+1. Generate complete payment schedule
+2. Build schedule table component with pagination
+3. Implement date calculations for each payment
+4. Add balloon payment handling
+5. Handle edge cases (early payoff, final payment adjustment)
+6. Build schedule table component with pagination
+7. Implement date calculations for each payment
+8. Add balloon payment handling
+9. Handle edge cases (early payoff, final payment adjustment)
 
 ### Phase 3: Visualization (Week 3)
-- Integrate Recharts library
-- Create balance-over-time line graph
-- Add interactive features (tooltips, zoom)
-- Make graphs responsive
-- Add principal vs interest visualization
-
+1. Integrate Recharts library
+2. Create balance-over-time line graph
+3. Add interactive features (tooltips, zoom)
+4. Make graphs responsive
+5. Add principal vs interest visualization
+  
 ### Phase 4: Additional Payments Feature (Week 4)
 - Implement recalculation logic for additional payments
 - Build comparison view
