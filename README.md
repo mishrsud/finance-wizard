@@ -1,73 +1,108 @@
-# React + TypeScript + Vite
+# finance-wizard 🧙‍♂️💰
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal finance tracking application built to master modern web development practices and AI-assisted coding workflows.
 
-Currently, two official plugins are available:
+## About
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+finance-wizard is a personal project with three core objectives:
 
-## React Compiler
+1. **Upskill on AI-assisted and agentic coding workflows** - Leverage modern AI tools to accelerate development and explore new patterns in AI-enhanced software engineering
+2. **Refresh modern React knowledge** - Get hands-on with the latest React ecosystem, hooks, state management, and best practices
+3. **Build a practical personal finance tool** - Create a functional application to track and manage personal finances effectively
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+<coming soon>
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Tech Stack
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- **Frontend**: React
+- **Styling**: [TBD - Tailwind CSS / styled-components / CSS Modules]
+- **State Management**: [TBD - Context API / Redux / Zustand]
+- **Data Persistence**: [TBD - Local Storage / IndexedDB / Backend API]
+- **Build Tool**: [TBD - Vite / Create React App]
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Getting Started
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### Prerequisites
+
+- Node.js (v18 or higher)
+- npm or yarn
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/yourusername/finance-wizard.git
+
+# Navigate to project directory
+cd finance-wizard
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## Project Structure
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
 ```
+finance-wizard/
+├── src/
+│   ├── components/     # React components (LoanInputForm, RepaymentSchedule, etc.)
+│   ├── utils/          # Utility functions
+│   │   ├── loanCalculations.ts  # Core amortization logic
+│   │   └── formatters.ts        # Currency, date, number formatting
+│   ├── types/          # TypeScript type definitions
+│   │   └── loan.types.ts        # LoanParameters, PaymentScheduleItem interfaces
+│   └── App.tsx         # Main application component
+├── public/             # Static assets
+└── README.md
+```
+
+## Development Roadmap
+
+- [ ] Set up project structure and tooling
+- [ ] Implement basic transaction tracking
+- [ ] Add data visualization
+- [ ] Add loan repayment calculator
+- [ ] Add monthly budget planner
+- [ ] Mobile responsive design
+- [ ] Testing suite
+
+## AI-Assisted Development Notes
+
+This project serves as an exploration of AI-assisted development workflows. Key areas of focus include:
+
+- Using AI for code generation and refactoring
+- Leveraging AI for debugging and optimization
+- Exploring agentic patterns in development
+- Documenting learnings and best practices
+
+## Learning Goals
+
+- Master React hooks (useState, useEffect, useContext, custom hooks)
+- Understand modern state management patterns
+- Practice component composition and reusability
+- Implement responsive design patterns
+- Write clean, maintainable code
+- Explore AI-enhanced development workflows
+
+## Contributing
+
+This is a personal learning project, but feedback and suggestions are welcome! Feel free to open an issue or submit a pull request.
+
+## License
+
+MIT License - feel free to use this project as inspiration for your own learning journey.
+
+## Acknowledgments
+
+Built with the assistance of AI coding tools as part of a personal upskilling initiative.
+
+---
+
+**Status**: 🚧 In Development
+
+Last Updated: January 2026
