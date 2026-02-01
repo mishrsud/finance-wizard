@@ -29,6 +29,15 @@ finance-wizard is a personal project with three core objectives:
 - Node.js (v18 or higher)
 - npm or yarn
 
+### Environment Variables
+
+Create a local `.env` file (not committed) based on `.env.example`:
+
+- `VITE_AUTH0_DOMAIN`
+- `VITE_AUTH0_CLIENT_ID`
+- Optional: `VITE_AUTH0_AUDIENCE`
+- Optional: `VITE_AUTH0_REDIRECT_URI`
+
 ### Installation
 
 ```bash
@@ -105,4 +114,4 @@ Built with the assistance of AI coding tools as part of a personal upskilling in
 
 **Status**: 🚧 In Development
 
-Last Updated: January 2026
+Last Updated: February 2026
